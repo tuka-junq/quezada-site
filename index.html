@@ -1,959 +1,633 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-
-<!-- Verificacao de dominio da Meta: libera a priorizacao de eventos (AEM) para iOS. Nao remover. -->
-<meta name="facebook-domain-verification" content="lc3fwfjd9i1kpnif4qnv7jzsvjqfd8">
-
-<!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-NZGWVXPR');</script>
-<!-- End Google Tag Manager -->
-
-<title>Quezada - Consultoria Estratégica &amp; Governança Empresarial</title>
-<meta name="description" content="Estruturamos decisões, relações societárias, contratos e riscos jurídicos para que sua empresa cresça com mais organização, previsibilidade e segurança.">
-<meta name="theme-color" content="#162d23">
-<link rel="canonical" href="https://www.quezada.com.br/">
-
-<meta property="og:type" content="website">
-<meta property="og:title" content="Quezada - Consultoria Estratégica &amp; Governança Empresarial">
-<meta property="og:description" content="Sua empresa precisa crescer sem depender de você para tudo.">
-<!-- endereço absoluto: o crawler que lê a tag não tem a página como base -->
-<meta property="og:image" content="https://www.quezada.com.br/assets/img/duo-base.webp">
-<meta property="og:url" content="https://www.quezada.com.br/">
-<meta property="og:locale" content="pt_BR">
-
-<!-- ══ Ícone do site ═══════════════════════════════════════════════════════
-     O que o Google mostra ao lado do resultado de busca é ESTE arquivo, e ele
-     tem exigências que o favicon antigo não cumpria: precisa ser QUADRADO e
-     múltiplo de 48px (o anterior era 180×154, e por isso o resultado saía com
-     o globo genérico). Daí os quadrados novos, recortados do mesmo desenho da
-     aba, e o `/favicon.ico` na raiz — endereço que o rastreador procura mesmo
-     sem nenhuma tag. Caminhos absolutos a partir da raiz, não relativos: o
-     ícone vale para o site inteiro, não para a página em que a tag aparece.
-     ═══════════════════════════════════════════════════════════════════════ -->
-<link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="48x48" href="/assets/logo/favicon-48.png">
-<link rel="icon" type="image/png" sizes="96x96" href="/assets/logo/favicon-96.png">
-<link rel="icon" type="image/png" sizes="192x192" href="/assets/logo/favicon-192.png">
-<!-- o iOS pinta o fundo de preto se houver transparência: este vai em pinho -->
-<link rel="apple-touch-icon" sizes="180x180" href="/assets/logo/apple-touch-icon.png">
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Quezada",
-  "url": "https://www.quezada.com.br/",
-  "logo": "https://www.quezada.com.br/assets/logo/favicon-192.png",
-  "description": "Consultoria estratégica e governança empresarial: decisões, relações societárias, contratos e riscos jurídicos.",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Av. Ipanema, 165 - Empresarial 18 do Forte, Sala 1114",
-    "addressLocality": "Barueri",
-    "addressRegion": "SP",
-    "addressCountry": "BR"
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Quezada | Advocacia e consultoria para donos e gestores de empresa</title>
+  <meta name="description" content="Advocacia e consultoria para donos e gestores de empresa: acordo entre sócios, sucessão familiar, contratos, trabalhista, cobrança e defesa em processos. Mensalidade fixa. Atendimento 100% online para todo o Brasil.">
+  <meta name="facebook-domain-verification" content="lc3fwfjd9i1kpnif4qnv7jzsvjqfd8">
+  <meta name="theme-color" content="#0c0b0c">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Quezada | Advocacia e consultoria para donos e gestores de empresa">
+  <meta property="og:description" content="Organizamos sócios, contratos e equipe para a sua empresa crescer sem depender de você.">
+  <meta property="og:url" content="https://www.quezada.com.br/">
+  <meta property="og:site_name" content="Quezada">
+  <meta property="og:image" content="https://www.quezada.com.br/assets/img/og-quezada.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Quezada: advocacia e consultoria para donos e gestores de empresa.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://www.quezada.com.br/">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/webp" sizes="48x48" href="assets/img/favicon-48.webp">
+  <link rel="icon" type="image/webp" sizes="192x192" href="assets/img/favicon-192.webp">
+  <link rel="preload" href="assets/fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/raleway.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/img/hero-angelson.webp" imagesrcset="assets/img/hero-angelson-sm.webp 720w, assets/img/hero-angelson.webp 1200w" imagesizes="(max-width: 860px) 100vw, 50vw" fetchpriority="high">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <!-- Google Tag Manager (container do quezada.com.br) -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-NZGWVXPR');</script>
+  <!-- End Google Tag Manager -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LegalService",
+    "name": "Quezada Consultoria Estratégica & Governança Empresarial",
+    "alternateName": "Quezada",
+    "url": "https://www.quezada.com.br/",
+    "logo": "https://www.quezada.com.br/assets/img/favicon-192.webp",
+    "image": "https://www.quezada.com.br/assets/img/og-quezada.jpg",
+    "description": "A Quezada põe a empresa em ordem e cuida da parte jurídica dela, com a mesma equipe: acordo entre sócios, passagem da empresa para a família, contratos, prevenção de processo trabalhista, cobrança e defesa em processos. Atendimento 100% online para todo o Brasil.",
+    "telephone": "+55-11-92548-3835",
+    "email": "contato@quezadaconsultoria.com.br",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. Ipanema, 165, Empresarial 18 do Forte, sala 1114",
+      "addressLocality": "Barueri",
+      "addressRegion": "SP",
+      "addressCountry": "BR"
+    },
+    "areaServed": { "@type": "Country", "name": "Brasil" },
+    "founder": [
+      { "@type": "Person", "name": "Angelson Quezada", "jobTitle": "Advogado e conselheiro de empresas" },
+      { "@type": "Person", "name": "Fabiana Quezada", "jobTitle": "Advogada, Direito Sistêmico" }
+    ],
+    "sameAs": ["https://instagram.com/grupo.quezada", "https://quezadaconsultoria.com.br/"]
   }
-}
-</script>
-
-<!-- woff2, e nao ttf. As duas linhas antigas mandavam o navegador baixar
-     261KB de TrueType em prioridade alta que a pagina NUNCA usa: o @font-face
-     lista o woff2 primeiro, entao o motor de fontes escolhe o woff2 e larga o
-     ttf (que so existe como ultimo recurso). Pior, o `raleway.semibold.ttf`
-     nem aparece no CSS -- eram 130KB baixados para nada, disputando a fila com
-     o CSS e o main.js no 4G. Aqui vao os dois arquivos que a primeira tela
-     realmente pede: a Raleway do subtitulo e a Cormorant do titulo. -->
-<link rel="preload" href="assets/fonts/raleway.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin>
-<!-- o .min, e nao o style.css: a fonte comentada tem 145KB e nao precisa
-     chegar ao navegador. Quem mexe no CSS roda `node scripts/build-css.mjs`. -->
-<link rel="stylesheet" href="css/style.min.css">
-
-<!-- O lockup da marca (24KB comprimidos) sai do caminho critico: media="print"
-     faz o navegador baixar sem bloquear a pintura, e o onload devolve a folha
-     para valer. Ele so aparece no menu mobile fechado e no rodape. -->
-<link rel="stylesheet" href="css/logo-lockup.css" media="print" onload="this.media='all'">
-<noscript><link rel="stylesheet" href="css/logo-lockup.css"></noscript>
-
-<!-- `defer` no head, e nao <script> solto no fim do body: o navegador comeca a
-     baixar o main.js junto com o CSS, em vez de so quando termina de ler os
-     51KB de HTML, e executa no DOMContentLoaded -- antes dos scripts que o GTM
-     injeta de forma assincrona. E o mesmo momento de execucao de antes, so que
-     com o download adiantado. -->
-<script src="js/main.js" defer></script>
-
-<!-- Aperto de mao adiantado com quem o GTM vai chamar. Sem isso, DNS + TLS de
-     cada host so comecam quando o script e pedido, ja com a pagina montada. -->
-<link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
-<link rel="preconnect" href="https://connect.facebook.net" crossorigin>
+  </script>
 </head>
 <body>
-
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NZGWVXPR"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
-<a class="sr-only" href="#conteudo">Pular para o conteúdo</a>
-
-<!-- ══════════════════════════════════ HEADER ══════════════════════════════ -->
-<header class="header" id="header">
-  <div class="header__inner">
-    <!-- endereço absoluto, e não `#top`: a marca leva para a home do site,
-         venha o visitante de onde vier -->
-    <a class="brand" href="https://www.quezada.com.br/" aria-label="Quezada — Consultoria Estratégica e Governança Empresarial">
-      <span class="brand__mark" aria-hidden="true"></span>
-      <span class="brand__word" aria-hidden="true"></span>
+<!-- ═════════════ CABEÇALHO ═════════════ -->
+<header class="header" data-header>
+  <div class="header__inner shell">
+    <a class="brand" href="#inicio" aria-label="Quezada, página inicial">
+      <img class="brand__mark" src="assets/img/simbolo-ouro.webp" alt="" width="37" height="34">
+      <img class="brand__word" src="assets/img/palavra-ouro.webp" alt="Quezada" width="118" height="18">
     </a>
-
-    <nav class="nav" aria-label="Navegação principal">
-      <a class="nav__link" href="#conscientizacao">O problema</a>
-      <a class="nav__link" href="#frentes">Onde entramos</a>
-      <a class="nav__link" href="#quem-conduz">Quem conduz</a>
-      <a class="nav__link" href="#planos">Planos</a>
-      <a class="nav__link" href="#livros">Livros</a>
-      <a class="btn nav__cta" href="https://wa.me/5511925483835?text=Ol%C3%A1.+Venho+pelo+site+e+gostaria+de+marcar+reuni%C3%A3o+para+entender+mais+sobre+a+Quezada.&ref=header" target="_blank" rel="noopener noreferrer">Agendar reunião</a>
-      <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-nav">
-        <span></span>
-      </button>
+    <nav class="nav" aria-label="Seções do site">
+      <a href="#solucoes">O que fazemos</a>
+      <a href="#como">Como funciona</a>
+      <a href="#planos">Planos</a>
+      <a href="#quem">Quem somos</a>
+      <a href="#faq">Dúvidas</a>
     </nav>
+    <a class="btn btn--sm btn--ghost" href="https://wa.me/5511925483835" data-wa="Olá! Vim pelo site da Quezada e quero conversar sobre a minha empresa." data-track="cta_header" data-ref="header" target="_blank" rel="noopener">
+      <svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg>
+      <span>Falar no WhatsApp</span>
+    </a>
   </div>
 </header>
 
-<nav class="mobile-nav" id="mobile-nav" aria-label="Navegação mobile">
-  <span class="mobile-nav__mark" aria-hidden="true"></span>
-  <a href="#conscientizacao">O problema</a>
-  <a href="#frentes">Onde entramos</a>
-  <a href="#quem-conduz">Quem conduz</a>
-  <a href="#planos">Planos</a>
-  <a href="#livros">Livros</a>
-  <a href="https://wa.me/5511925483835?text=Ol%C3%A1.+Venho+pelo+site+e+gostaria+de+marcar+reuni%C3%A3o+para+entender+mais+sobre+a+Quezada.&ref=menu" target="_blank" rel="noopener noreferrer">Agendar reunião</a>
-</nav>
-
 <main id="conteudo">
 
-<!-- ══════════════════════════════════════════════════════════════════════════
-     CENA DE ABERTURA — hero → custo diário → operação
-     Uma única tela presa. Os vídeos se revezam e a cópia entra e sai;
-     nenhuma seção "sobe de baixo".
-     ══════════════════════════════════════════════════════════════════════ -->
-<!-- 490vh, não 660: a cauda depois do vídeo da mesa era de ~1500px de rolagem
-     com a cena já encerrada. As distâncias de cada trecho continuam as mesmas
-     em pixels; só a sobra no fim foi cortada, para a seção seguinte vir logo
-     que a animação termina.
-     A altura mora na FOLHA DE ESTILO (`.scene { --cena-h }`), não aqui: no
-     celular ela vira 640vh, porque lá a bagunça da mesa recebe uma fatia bem
-     maior do roteiro. Como estilo em atributo vence qualquer regra de folha,
-     deixar os 490vh no `style=` fazia o celular continuar com a cena curta —
-     silenciosamente, porque não é erro nenhum. -->
-<section class="scene" id="top" data-scene>
-  <div class="scene__pin">
+<!-- ═════════════ 1 · TOPO ═════════════ -->
+<section class="hero" id="inicio" aria-labelledby="hero-title">
+  <div class="hero__media" data-parallax="0.12">
+    <img src="assets/img/hero-angelson.webp"
+         srcset="assets/img/hero-angelson-sm.webp 720w, assets/img/hero-angelson.webp 1200w"
+         sizes="(max-width: 860px) 100vw, 50vw"
+         alt="Angelson Quezada, sócio-fundador, diante de uma balança da justiça e de um gráfico de crescimento"
+         width="1200" height="1200" fetchpriority="high">
+  </div>
+  <div class="hero__glow" aria-hidden="true"></div>
 
-    <!-- ══ Camadas, na ordem em que assumem a cena ══════════════════════════
-         O mesmo roteiro é filmado em dois enquadramentos: 16:9 no desktop e
-         9:16 no celular. `data-only` diz de quem é cada camada — o que não é
-         da tela atual sai do DOM antes de baixar qualquer byte (initBreakpoint
-         no main.js). É por isso que NENHUMA delas tem `src` direto.
-         Os marcadores de texto (`data-beat`) são compartilhados, mas o CELULAR
-         tem o seu próprio quadro de tempos: onde existe `data-beat-sm` (ou
-         `-range-sm`/`-live-sm`), o initBreakpoint troca o valor antes de
-         qualquer palco começar. O roteiro é o mesmo; no celular a bagunça da
-         mesa dura muito mais rolagem e a lavagem verde tem uma etapa só dela.
-         ══════════════════════════════════════════════════════════════════ -->
+  <div class="hero__content shell">
+    <div class="hero__copy">
+      <p class="eyebrow hero__eyebrow" data-hero="0">Consultoria estratégica + jurídico empresarial · 100% online</p>
+      <h1 class="display hero__title" id="hero-title" data-angle-title>
+        <span class="line"><span data-hero="1">Advocacia e consultoria</span></span>
+        <span class="line"><span data-hero="2">para <em class="hl">donos e gestores</em></span></span>
+        <span class="line"><span data-hero="3"><em class="hl">de empresa.</em></span></span>
+      </h1>
+      <p class="hero__sub" data-hero="4" data-angle-sub>Organizamos contratos, sociedades e equipes para <strong>reduzir riscos e fazer sua empresa crescer sem depender de você.</strong></p>
 
-    <!-- ─── desktop, 16:9 ─────────────────────────────────────────────── -->
-    <img class="scene__layer scene__layer--poster" data-only="lg"
-         data-src="assets/img/transicao-poster.webp" alt="" aria-hidden="true">
-
-    <video class="scene__layer" data-only="lg" data-live="0,0.16"
-           autoplay muted loop playsinline preload="auto" aria-hidden="true"
-           data-loop-webm="assets/video/hero-estrutura.webm"
-           data-loop-mp4="assets/video/hero-estrutura.mp4"></video>
-
-    <!-- O zoom da estrutura para dentro da sala é conduzido pela ROLAGEM.
-         21% da cena — cerca de uma tela de rolagem para os 8s de vídeo. As
-         camadas vizinhas acendem antes e apagam depois (`data-live` mais largo
-         que `data-range`), então as três se cruzam em fusão, sem corte. -->
-    <video class="scene__layer" data-only="lg" data-scrub data-range="0.12,0.33" data-live="0.10,0.37"
-           muted playsinline preload="none"
-           data-src="assets/video/transicao-sala.mp4" data-src-sm="assets/video/transicao-sala-sm.mp4" aria-hidden="true"></video>
-
-    <!-- último frame da transição, congelado: a sala fica organizada e parada
-         enquanto os textos 02 e 03 acontecem -->
-    <img class="scene__layer" data-only="lg" data-live="0.31,1"
-         data-src="assets/img/sala-organizada.webp" alt="" aria-hidden="true">
-
-    <!-- a mesa se bagunçando: a ROLAGEM dispara, mas não conduz quadro a
-         quadro — passou de 0.85 e o vídeo corre sozinho, logo depois de o
-         remate entrar (0.78). Subir de volta rebobina. -->
-    <video class="scene__layer" data-only="lg" data-autoplay-at="0.85" data-autoplay-until="0.97"
-           muted playsinline preload="none"
-           data-src="assets/video/sala-desarrumada.mp4" data-src-sm="assets/video/sala-desarrumada-sm.mp4" aria-hidden="true"></video>
-
-    <!-- ─── celular, 9:16 ─────────────────────────────────────────────────
-         Outro enquadramento E outro quadro de tempos. Três diferenças de fundo:
-         · a sala parada é IMAGEM (`mesa-resp.webp`), não um vídeo pausado —
-           é o trecho mais longo da cena e assim os dois vídeos pesados ficam
-           fora de cena, um já liberado e o outro ainda por baixar;
-         · a mesa se bagunçando é `data-scrub`, conduzida quadro a quadro pela
-           rolagem, e não disparada por ela;
-         · essa bagunça recebe 26% de uma cena de 640vh — cerca de 1,4 tela de
-           rolagem para os 8s de vídeo, contra 0,74 tela antes. Como o scrub
-           amarra o quadro à rolagem, mais distância é a MESMA animação em
-           ritmo mais calmo. Aqui as faixas já vêm no tempo do celular; não
-           precisam de `-sm` porque estas camadas só existem no celular. -->
-    <img class="scene__layer scene__layer--poster" data-only="sm"
-         data-src="assets/img/hero-resp-poster.webp" alt="" aria-hidden="true">
-
-    <video class="scene__layer" data-only="sm" data-live="0,0.12"
-           autoplay muted loop playsinline preload="auto" aria-hidden="true"
-           data-loop-webm="assets/video/hero-responsivo.webm"
-           data-loop-mp4="assets/video/hero-responsivo.mp4"></video>
-
-    <video class="scene__layer" data-only="sm" data-scrub data-range="0.09,0.25" data-live="0.07,0.29"
-           muted playsinline preload="none"
-           data-src="assets/video/transicao-sala-resp.mp4" aria-hidden="true"></video>
-
-    <img class="scene__layer" data-only="sm" data-live="0.23,0.74"
-         data-src="assets/img/mesa-resp.webp" alt="" aria-hidden="true">
-
-    <video class="scene__layer" data-only="sm" data-scrub data-range="0.72,0.98" data-live="0.70,1"
-           muted playsinline preload="none"
-           data-src="assets/video/sala-desarrumada-resp.mp4" aria-hidden="true"></video>
-
-    <!-- último quadro da bagunça, congelado: entra por cima do vídeo no fim da
-         faixa, para ele não ficar decodificando o que já parou de se mexer -->
-    <img class="scene__layer" data-only="sm" data-live="0.965,1"
-         data-src="assets/img/mesa-bagunca-resp.webp" alt="" aria-hidden="true">
-
-    <div class="scene__veil" aria-hidden="true"></div>
-
-    <!-- A lavagem verde da metade esquerda. Entra junto com a cópia, sem
-         espera, e morre antes da mesa, no canto direito, que continua limpa.
-         É ela que devolve o texto claro à cena. Subindo, sai junto.
-         No CELULAR ela vem de baixo e não é acesa por marcador: quem manda na
-         opacidade e na altura dela é a rolagem, quadro a quadro (`--wash-o` e
-         `--wash-h`, escritos pelo initStages). O marcador continua aqui só
-         para o inventário de estados; a folha de estilo do celular sobrepõe. -->
-    <div class="scene__wash" data-beat="0.33,1" data-beat-sm="0.25,1" aria-hidden="true"></div>
-
-    <div class="scene__stack">
-
-      <!-- 01 · HERO -->
-      <div class="scene__copy scene__copy--hero">
-        <div class="shell shell--wide">
-          <div class="beat hero__block is-on" data-beat="0,0.12" data-beat-sm="0,0.09">
-            <p class="eyebrow">Consultoria estratégica &amp; governança empresarial</p>
-            <h1 class="hero__title">
-              <span class="line-mask is-in"><span>Sua empresa precisa</span></span>
-              <span class="line-mask is-in"><span class="gold" style="--d:80ms">crescer sem depender</span></span>
-              <span class="line-mask is-in"><span style="--d:160ms"><span class="gold">de você</span> para tudo.</span></span>
-            </h1>
-            <p class="hero__sub">
-              Estruturamos decisões, relações societárias, contratos e riscos jurídicos para que sua
-              empresa cresça com mais organização, previsibilidade e segurança.
-            </p>
-            <div class="btn-row">
-              <a class="btn" href="#frentes">
-                Como podemos ajudar
-                <svg class="btn__arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                  <path d="M1 8h13M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-              </a>
-              <a class="btn btn--ghost" href="https://wa.me/5511925483835?text=Ol%C3%A1.+Venho+pelo+site+e+gostaria+de+marcar+reuni%C3%A3o+para+entender+mais+sobre+a+Quezada.&ref=hero" target="_blank" rel="noopener noreferrer">Agendar reunião</a>
-            </div>
-          </div>
-        </div>
+      <div class="hero__cta" data-hero="5">
+        <a class="btn btn--gold btn--lg" href="https://wa.me/5511925483835" data-wa="Olá! Vim pelo site e quero organizar a minha empresa. Podemos conversar?" data-track="cta_hero" data-ref="hero" target="_blank" rel="noopener">
+          <span>Quero organizar minha empresa</span>
+          <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+        <p class="micro">Conversa inicial pelo WhatsApp · sem compromisso</p>
+        <a class="link-arrow" href="#raio-x" data-track="cta_hero_quiz">Ou faça o Raio-X da sua empresa em 2 minutos <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </div>
-
-      <!-- 02 · CUSTO DIÁRIO — entra no instante em que a sala termina de se
-           formar: sem espera e sem escalonamento, a cópia inteira e a lavagem
-           verde acendem de uma vez. Subindo, saem juntas. As faixas de 02 e 03
-           são vizinhas mas NÃO se tocam — era a sobreposição que fazia os dois
-           aparecerem ao mesmo tempo na volta. -->
-      <div class="scene__copy scene__copy--mid">
-        <div class="shell">
-          <div class="scene-mid beat beat--group beat--junto" data-beat="0.33,0.60" data-beat-sm="0.25,0.47">
-            <h2 class="h2">
-              Sua empresa cresce, dá lucro.
-              <span class="gold">Mas ainda espera por você para decidir.</span>
-            </h2>
-            <p class="lede">
-              A maioria das PMEs chega a um ponto em que o crescimento torna-se o maior risco.
-              Não por falta de clientes, por falta de estrutura para suportar o que veio.
-            </p>
-            <p class="lede">
-              A empresa vende, contrata e assume novas responsabilidades, mas continua dependente
-              da presença do fundador para funcionar.
-            </p>
-          </div>
-        </div>
-      </div>
-
-      <!-- 03 · OPERAÇÃO — a rolagem traz o bloco e o texto e os cards entram
-           juntos, com um respiro de 300ms. O remate e o vídeo da bagunça têm
-           marcador próprio: voltam a depender da rolagem, e desfazem na volta. -->
-      <div class="scene__copy scene__copy--left">
-        <div class="shell shell--wide">
-          <div class="scene-left beat beat--group" id="cena-operacao" data-beat="0.60,1" data-beat-sm="0.47,1">
-            <h2 class="h2" style="--d:300ms">Quem decide quando você não está na sala?</h2>
-            <p class="lede" style="--d:300ms">
-              Enquanto o gráfico sobe, a falta de estrutura passa despercebida.
-            </p>
-
-            <div class="pains" style="--d:300ms">
-              <article class="pain glass glass--pine">
-                <p class="pain__num">01</p>
-                <h3 class="pain__title">Só você sabe como funciona</h3>
-                <p class="pain__text">Se você tirar férias, o que acontece?</p>
-              </article>
-              <article class="pain glass glass--pine">
-                <p class="pain__num">02</p>
-                <h3 class="pain__title">Contratos no improviso</h3>
-                <p class="pain__text">Baixado na internet, assinado na confiança. Funciona até o dia em que precisar usar.</p>
-              </article>
-              <article class="pain glass glass--pine">
-                <p class="pain__num">03</p>
-                <h3 class="pain__title">Sócios na confiança</h3>
-                <p class="pain__text">Tudo combinado verbalmente, até a visão mudar.</p>
-              </article>
-              <article class="pain glass glass--pine">
-                <p class="pain__num">04</p>
-                <h3 class="pain__title">Medo crônico do trabalhista</h3>
-                <p class="pain__text">Um processo pode acabar com o resultado do ano inteiro.</p>
-              </article>
-            </div>
-
-            <!-- Marcador PRÓPRIO dentro do grupo (o `:not(.beat)` da folha de
-                 estilo deixa passar quem tem o seu): quem traz o remate é a
-                 rolagem, e subir de volta o recolhe. O vídeo da mesa dispara
-                 logo em seguida, em 0.66. -->
-            <!-- 0.70 no celular, e não 0.62: lá o remate é ancorado no rodapé
-                 da tela, por fora do bloco, e nessa posição ele cai em cima da
-                 última fileira de cards. Entra depois que elas saem. -->
-            <!-- Os três <span> só viram linhas no celular (`display: block`).
-                 No desktop são inline e o espaço entre eles é o do HTML: a
-                 frase quebra sozinha, exatamente como antes. -->
-            <p class="scene-kicker beat" data-beat="0.78,1" data-beat-sm="0.70,1"><span>Quando percebe,</span> <span>a operação está</span> <span>um caos.</span></p>
-          </div>
-        </div>
-      </div>
-
     </div>
+  </div>
 
-    <div class="scene__scroll beat" data-beat="0,0.07" data-beat-sm="0,0.05" aria-hidden="true">
-      <i></i><span>Role</span>
-    </div>
-
-    <div class="scene__progress" aria-hidden="true"><i></i></div>
+  <div class="proofbar" data-hero="7">
+    <ul class="proofbar__list shell">
+      <li><strong data-count="30" data-prefix="+">+30</strong><span>anos trabalhando com empresas e sócios</span></li>
+      <li><strong>Método SOL</strong><span>método próprio, publicado em livro</span></li>
+      <li><strong>2 frentes</strong><span>gestão e jurídico no mesmo time, da prevenção à defesa</span></li>
+      <li><strong data-count="100" data-suffix="%">100%</strong><span>online, para todo o Brasil</span></li>
+    </ul>
   </div>
 </section>
 
-<!-- ══════════════════ 04 · CONSCIENTIZAÇÃO / DADOS ════════════════════════ -->
-<section class="section section--paper stack" id="conscientizacao">
-  <div class="shell shell--wide">
-    <div class="aware__grid">
+<!-- ═════════════ 2 · PARA QUEM É ═════════════ -->
+<section class="section pine" id="sinais" aria-labelledby="sinais-title">
+  <div class="shell sinais">
+    <div class="sinais__copy">
+      <header class="sec-head sec-head--left" data-reveal>
+        <p class="eyebrow">Para quem é</p>
+        <h2 class="h2" id="sinais-title">Para o dono ou gestor que já tem clientes e faturamento, <span class="h2__muted">mas ainda resolve tudo sozinho.</span></h2>
+      </header>
 
-      <div>
-        <p class="eyebrow" data-reveal="fade">Mais comum do que parece</p>
-        <h2 class="h2 h2--forte" data-reveal>
-          Quando a operação cresce antes da estrutura, alguns riscos permanecem
-          <span class="gold">invisíveis.</span>
-        </h2>
-        <p class="lede" data-reveal style="--d:120ms; margin-top:1.15rem">
-          À medida que a operação se expande, aumentam os contratos, as relações, as decisões
-          e os riscos. Sem uma estrutura correspondente, pequenas fragilidades passam a se acumular.
-        </p>
-        <div class="aware__note" data-reveal style="--d:240ms">
-          A diferença está em reconhecer o momento e organizar a empresa antes que o acúmulo
-          vire problema.
-        </div>
-      </div>
-
-      <div class="stats">
-        <div class="stat" data-stat style="--fill:0.9; --d:0ms">
-          <p class="stat__value"><span data-count="90">0</span><small>%</small></p>
-          <div class="stat__track"><i></i></div>
-          <p class="stat__label">das PMEs enfrentam dificuldades financeiras.</p>
-        </div>
-        <div class="stat" data-stat style="--fill:0.6; --d:220ms">
-          <p class="stat__value"><small>+</small><span data-count="60">0</span><small>%</small></p>
-          <div class="stat__track"><i></i></div>
-          <p class="stat__label">não possuem controles formais de caixa.</p>
-        </div>
-        <div class="stat" data-stat style="--fill:0.29; --d:440ms">
-          <p class="stat__value"><span data-count="29">0</span><small>%</small></p>
-          <div class="stat__track"><i></i></div>
-          <p class="stat__label">encerram suas atividades antes de completar cinco anos.</p>
-        </div>
-      </div>
-
+      <ul class="signals">
+        <li class="signal" data-reveal style="--d:0"><h3>Tudo passa <em>por você.</em></h3><p>Até nas férias.</p></li>
+        <li class="signal" data-reveal style="--d:1"><h3>O acordo com o sócio <em>é de boca.</em></h3><p>Funciona até alguém mudar de ideia.</p></li>
+        <li class="signal" data-reveal style="--d:2"><h3>A equipe cresceu, <em>a papelada não.</em></h3><p>Um processo trabalhista pode levar o lucro do ano.</p></li>
+        <li class="signal" data-reveal style="--d:3"><h3>O cliente atrasa <em>e ninguém cobra.</em></h3><p>O dinheiro fica parado na rua.</p></li>
+        <li class="signal" data-reveal style="--d:4"><h3>O contrato <em>é da internet.</em></h3><p>Só é testado quando dá problema.</p></li>
+        <li class="signal" data-reveal style="--d:5"><h3>Os filhos vão assumir, <em>mas ninguém combinou como.</em></h3><p>E o assunto fica para depois.</p></li>
+      </ul>
     </div>
+
+    <div class="phone-wrap" aria-hidden="true">
+      <div class="phone" data-phone>
+        <div class="phone__notch"></div>
+        <div class="phone__top">
+          <span class="phone__time">23:48</span>
+          <span class="phone__app">WhatsApp <b class="phone__badge" data-badge>0</b></span>
+        </div>
+        <ul class="phone__list">
+          <li><b>Equipe</b><span>Chefe, pode aprovar o orçamento? Só falta você.</span><i>23:41</i></li>
+          <li><b>Financeiro</b><span>O cliente atrasou de novo. Cobro ou espero?</span><i>23:43</i></li>
+          <li><b>Sócio</b><span>Precisamos conversar sobre a divisão dos lucros.</span><i>23:44</i></li>
+          <li><b>RH</b><span>Chegou uma notificação trabalhista. E agora?</span><i>23:46</i></li>
+          <li><b>Cliente</b><span>Esse contrato tem multa se eu cancelar?</span><i>23:47</i></li>
+          <li><b>Gerente</b><span>Só você pode decidir isso, né?</span><i>23:48</i></li>
+        </ul>
+      </div>
+      <p class="phone-caption">Se você desligar o celular por 7 dias, o que para?</p>
+    </div>
+  </div>
+
+  <div class="shell bridge" data-reveal>
+    <p class="bridge__quote">A Quezada resolve isso, <strong>com advogados e consultores na mesma equipe.</strong></p>
+    <a class="btn btn--gold" href="https://wa.me/5511925483835" data-wa="Olá! Me reconheci no site e quero organizar a minha empresa." data-track="cta_sinais" target="_blank" rel="noopener"><span>Quero organizar minha empresa</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
   </div>
 </section>
 
-<!-- ══════════════════════ 05 · ONDE A QUEZADA ENTRA ═══════════════════════ -->
-<section class="section fronts-sec stack" id="frentes" data-fronts>
-  <div class="fronts__bg is-on" data-bg="base" data-bg-src="assets/img/frentes-base.webp" aria-hidden="true"></div>
-  <div class="fronts__bg" data-bg="a" data-bg-src="assets/img/frente-assessoria.webp" aria-hidden="true"></div>
-  <div class="fronts__bg" data-bg="b" data-bg-src="assets/img/frente-governanca.webp" aria-hidden="true"></div>
-  <div class="fronts__veil" aria-hidden="true"></div>
+<!-- ═════════════ 3 · O QUE FAZEMOS ═════════════ -->
+<section class="section ivory" id="solucoes" aria-labelledby="solucoes-title">
+  <div class="shell">
+    <header class="sec-head" data-reveal>
+      <p class="eyebrow">O que fazemos</p>
+      <h2 class="h2" id="solucoes-title">Consultoria e advocacia num lugar só.</h2>
+      <p class="lede">Você não precisa contratar um consultor e um advogado separados.</p>
+    </header>
 
-  <div class="shell shell--wide">
-    <div class="sec-head">
-      <p class="eyebrow" data-reveal="fade">Onde a Quezada entra</p>
-      <h2 class="h2" data-reveal>Duas frentes para organizar o crescimento e proteger o que sustenta a empresa.</h2>
+    <div class="tabs" role="tablist" aria-label="Consultoria e jurídico" data-tabs>
+      <button class="tabs__btn is-active" role="tab" aria-selected="true" aria-controls="frente-a" id="tab-a" data-tab="a">Consultoria</button>
+      <button class="tabs__btn" role="tab" aria-selected="false" aria-controls="frente-b" id="tab-b" data-tab="b" tabindex="-1">Jurídico</button>
+      <span class="tabs__ink" aria-hidden="true"></span>
     </div>
 
     <div class="fronts">
+      <div class="front is-active" id="frente-a" role="tabpanel" aria-labelledby="tab-a" data-panel="a">
+        <header class="front__head" data-reveal>
+          <p class="front__kicker">Para a empresa funcionar sem você</p>
+          <h3 class="h3">Consultoria</h3>
+        </header>
+        <article class="svc" data-reveal style="--d:0">
+          <h4 class="svc__title">Acordo entre sócios</h4>
+          <p class="svc__desc">Regras claras sobre quem decide, quem entra e quem sai da sociedade.</p>
+          <a class="svc__cta" href="https://wa.me/5511925483835" data-wa="Olá! Vim pelo site e quero conversar sobre acordo entre sócios." data-track="cta_servico" data-label="acordo_socios" target="_blank" rel="noopener">Falar sobre isso <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="svc" data-reveal style="--d:1">
+          <h4 class="svc__title">Sucessão familiar</h4>
+          <p class="svc__desc">A passagem da empresa para os filhos, planejada antes de virar briga.</p>
+          <a class="svc__cta" href="https://wa.me/5511925483835" data-wa="Olá! Vim pelo site e quero conversar sobre sucessão familiar." data-track="cta_servico" data-label="sucessao" target="_blank" rel="noopener">Falar sobre isso <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="svc" data-reveal style="--d:2">
+          <h4 class="svc__title">Mediação entre sócios</h4>
+          <p class="svc__desc">Conversas conduzidas pela Fabiana Quezada para sócios e líderes voltarem a decidir juntos.</p>
+          <a class="svc__cta" href="https://wa.me/5511925483835" data-wa="Olá! Vim pelo site e quero conversar sobre mediação entre sócios." data-track="cta_servico" data-label="alinhamento" target="_blank" rel="noopener">Falar sobre isso <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="svc" data-reveal style="--d:3">
+          <h4 class="svc__title">Organização da gestão</h4>
+          <p class="svc__desc">Cada pessoa sabe o que faz e o que pode decidir sem você.</p>
+          <a class="svc__cta" href="https://wa.me/5511925483835" data-wa="Olá! Vim pelo site. Tudo na minha empresa depende de mim e quero mudar isso." data-track="cta_servico" data-label="governanca" target="_blank" rel="noopener">Falar sobre isso <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </article>
+      </div>
 
-      <article class="front front--a glass glass--light" data-front="a" data-reveal="left">
-        <h3 class="front__title">Assessoria jurídica empresarial</h3>
-        <p class="front__intro">
-          Atuamos de forma contínua nas questões jurídicas, reduzindo vulnerabilidades e
-          oferecendo suporte antes, durante e, quando necessário, depois do conflito.
-        </p>
-        <dl class="front__list">
-          <div class="front__item">
-            <dt>Contratos empresariais</dt>
-            <dd>Contratos personalizados para proteger a operação nos momentos mais importantes.</dd>
-          </div>
-          <div class="front__item">
-            <dt>Prevenção trabalhista</dt>
-            <dd>Revisão de práticas e criação dos regulamentos necessários.</dd>
-          </div>
-          <div class="front__item">
-            <dt>Recuperação de crédito e cobrança</dt>
-            <dd>Estratégias para recuperar recebíveis e evitar a inadimplência.</dd>
-          </div>
-          <div class="front__item">
-            <dt>Contencioso estratégico</dt>
-            <dd>Atuação técnica quando o risco já se transformou em disputa ou processo.</dd>
-          </div>
-        </dl>
-        <p class="front__foot">Mais segurança e previsibilidade para conduzir decisões importantes.</p>
-      </article>
-
-      <article class="front front--b glass glass--light" data-front="b" data-reveal="right">
-        <h3 class="front__title">Consultoria em governança empresarial</h3>
-        <p class="front__intro">
-          Organizamos papéis, responsabilidades, processos de decisão e relações entre sócios
-          para que a empresa funcione com mais clareza e menos dependência.
-        </p>
-        <dl class="front__list">
-          <div class="front__item">
-            <dt>Acordo e relações societárias</dt>
-            <dd>Regras claras prevenindo impasses e protegendo a relação entre os sócios.</dd>
-          </div>
-          <div class="front__item">
-            <dt>Governança prática para PMEs</dt>
-            <dd>Estrutura essencial para organizar decisões sem burocracia desnecessária.</dd>
-          </div>
-          <div class="front__item">
-            <dt>Sucessão em empresas familiares</dt>
-            <dd>Planejamento para preservar o negócio, o patrimônio e as relações.</dd>
-          </div>
-          <div class="front__item">
-            <dt>Alinhamento entre sócios e lideranças</dt>
-            <dd>Clareza de papéis para reduzir conflitos e melhorar a tomada de decisão.</dd>
-          </div>
-        </dl>
-        <p class="front__foot">Menos dependência do fundador para a empresa seguir decidindo.</p>
-      </article>
-
-    </div>
-
-    <div class="fronts__cta" data-reveal>
-      <a class="btn" href="#planos">
-        Conheça nossos planos
-        <svg class="btn__arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-          <path d="M1 8h13M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════ 06 · QUEM CONDUZ (tela cheia) ══════════════════ -->
-<section class="duo" id="quem-conduz" data-duo>
-  <div class="duo__pin">
-
-    <div class="duo__figure">
-      <img class="duo__layer duo__layer--base" loading="lazy" src="assets/img/duo-base.webp"
-           alt="Angelson e Fabiana Quezada sentados à mesa com o símbolo da Quezada." decoding="async">
-      <img class="duo__layer duo__layer--green" loading="lazy" src="assets/img/duo-verde.webp"
-           srcset="assets/img/duo-verde-sm.webp 960w, assets/img/duo-verde.webp 1920w" sizes="100vw"
-           alt="" aria-hidden="true" decoding="async">
-
-      <div class="duo__glass duo__glass--left glass" aria-hidden="true"></div>
-      <div class="duo__glass duo__glass--right glass" aria-hidden="true"></div>
-
-      <img class="duo__layer duo__layer--person duo__layer--angelson" loading="lazy" src="assets/img/duo-cutout.webp" alt="" aria-hidden="true" decoding="async">
-      <img class="duo__layer duo__layer--person duo__layer--fabiana" loading="lazy" src="assets/img/duo-cutout.webp" alt="" aria-hidden="true" decoding="async">
-    </div>
-
-    <div class="duo__intro">
-      <div class="shell shell--wide">
-        <p class="eyebrow">Quem conduz</p>
-        <h2 class="h2">
-          <span class="gold">Razão e Emoção:</span> duas especialidades. Uma visão completa da empresa.
-        </h2>
-        <p class="lede">
-          Cada projeto é conduzido a partir de duas dimensões que não podem ser separadas: a estrutura
-          que organiza o negócio e as relações que sustentam essa estrutura.
-        </p>
+      <div class="front front--legal" id="frente-b" role="tabpanel" aria-labelledby="tab-b" data-panel="b">
+        <header class="front__head" data-reveal>
+          <p class="front__kicker">Para a empresa estar protegida</p>
+          <h3 class="h3">Jurídico</h3>
+        </header>
+        <article class="svc" data-reveal style="--d:0">
+          <h4 class="svc__title">Contratos</h4>
+          <p class="svc__desc">Contratos feitos para o seu negócio, que protegem a empresa quando dá problema.</p>
+          <a class="svc__cta" href="https://wa.me/5511925483835" data-wa="Olá! Vim pelo site e quero revisar os contratos da minha empresa." data-track="cta_servico" data-label="contratos" target="_blank" rel="noopener">Falar sobre isso <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="svc" data-reveal style="--d:1">
+          <h4 class="svc__title">Trabalhista</h4>
+          <p class="svc__desc">Contratos, horários e demissões em dia, para evitar processo.</p>
+          <a class="svc__cta" href="https://wa.me/5511925483835" data-wa="Olá! Vim pelo site e quero organizar a parte trabalhista da minha empresa." data-track="cta_servico" data-label="trabalhista" target="_blank" rel="noopener">Falar sobre isso <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="svc" data-reveal style="--d:2">
+          <h4 class="svc__title">Cobrança</h4>
+          <p class="svc__desc">Notificação, protesto e ação na Justiça para receber de quem não paga.</p>
+          <a class="svc__cta" href="https://wa.me/5511925483835" data-wa="Olá! Vim pelo site. Tenho clientes que não pagam e quero organizar a cobrança." data-track="cta_servico" data-label="credito" target="_blank" rel="noopener">Falar sobre isso <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="svc svc--urgent" data-reveal style="--d:3">
+          <h4 class="svc__title">Defesa em processos</h4>
+          <p class="svc__desc">Defesa da empresa e dos sócios em processos trabalhistas e de cobrança.</p>
+          <a class="svc__cta" href="https://wa.me/5511925483835" data-wa="Olá! Vim pelo site. Recebi um processo ou notificação e preciso de orientação." data-track="cta_servico" data-label="defesa" target="_blank" rel="noopener">Falar agora <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </article>
       </div>
     </div>
-
-    <!-- Angelson está à esquerda da imagem → o texto dele entra à direita -->
-    <article class="duo__panel duo__panel--right glass" id="painel-angelson">
-      <h3 class="duo__name">Angelson Quezada</h3>
-      <p class="duo__role">Estratégia, governança e arquitetura jurídica</p>
-      <p class="duo__bio">
-        Atua ao lado de fundadores, sócios e lideranças na construção de empresas mais
-        organizadas, protegidas e preparadas para crescer além da dependência de seus fundadores.
-      </p>
-      <p class="duo__bio">
-        Com mais de 30 anos de experiência jurídica e empresarial, integra estratégia, governança
-        corporativa e arquitetura jurídica para estruturar decisões, reduzir vulnerabilidades e
-        fortalecer as relações que sustentam o negócio. Autor de <em>Arquitetura da Ordem</em>.
-      </p>
-      <p class="duo__tags">Governança · Societário · Compliance · Sucessão · M&amp;A · Gestão de riscos</p>
-      <a class="btn btn--ghost btn--sm" href="#livro-arquitetura">Conheça sua obra</a>
-    </article>
-
-    <!-- Fabiana está à direita da imagem → o texto dela entra à esquerda -->
-    <article class="duo__panel duo__panel--left glass" id="painel-fabiana">
-      <h3 class="duo__name">Fabiana Quezada</h3>
-      <p class="duo__role">Pessoas, cultura e alinhamento sistêmico</p>
-      <p class="duo__bio">
-        Conduz os processos de alinhamento entre sócios, líderes e familiares, atuando sobre
-        conflitos e dinâmicas que a estrutura jurídica, sozinha, não consegue resolver.
-      </p>
-      <p class="duo__bio">
-        É fundadora da Sociedade Brasileira de Direito Sistêmico, pioneira em implementar o tema
-        no Brasil, foi presidente da Comissão de Direito Sistêmico da OAB/SP e acumula mais de
-        100 mil horas dedicadas à formação de profissionais.
-      </p>
-      <p class="duo__tags">Alinhamento societário · Cultura · Mediação · Liderança · Empresas familiares</p>
-      <a class="btn btn--ghost btn--sm" href="#livro-pensamento">Conheça sua obra</a>
-    </article>
-
   </div>
 </section>
 
-<!-- ═════════════════════════════ 07 · PLANOS ══════════════════════════════ -->
-<section class="section section--dark plans-sec" id="planos">
-  <div class="shell shell--wide">
-    <div class="sec-head">
-      <p class="eyebrow" data-reveal="fade">Como a Quezada pode colaborar</p>
-      <h2 class="h2" data-reveal>Uma estrutura jurídica adequada ao momento da sua empresa.</h2>
-      <p class="lede" data-reveal style="--d:120ms">
-        Do suporte essencial ao acompanhamento estratégico completo, cada plano oferece diferentes
-        níveis de proximidade, prevenção e suporte para atender sua real demanda.
-      </p>
+<!-- ═════════════ 4 · COMO COMEÇAR ═════════════ -->
+<section class="section paper" id="como" aria-labelledby="como-title">
+  <div class="shell how">
+    <div class="how__copy">
+      <header class="sec-head sec-head--left" data-reveal>
+        <p class="eyebrow">Como funciona</p>
+        <h2 class="h2" id="como-title">Do primeiro contato a um time cuidando da sua empresa.</h2>
+      </header>
+
+      <ol class="steps" data-steps>
+        <li class="steps__line" aria-hidden="true"><span data-steps-fill></span></li>
+        <li class="step" data-reveal>
+          <span class="step__n">01</span>
+          <h3 class="step__title">Conversa inicial</h3>
+          <p>Você conta pelo WhatsApp o momento da empresa e marca uma reunião por vídeo com nosso especialista.</p>
+        </li>
+        <li class="step" data-reveal>
+          <span class="step__n">02</span>
+          <h3 class="step__title">Diagnóstico Inicial <small>15 a 20 dias</small></h3>
+          <p>Olhamos sócios, contratos, equipe, cobrança e decisões. <strong>Você recebe os riscos em ordem de prioridade e o plano certo para o seu momento.</strong></p>
+        </li>
+        <li class="step" data-reveal>
+          <span class="step__n">03</span>
+          <h3 class="step__title">Plano mensal</h3>
+          <p>Consultoria e jurídico acompanhando a empresa todo mês, com mensalidade fixa.</p>
+        </li>
+        <li class="step" data-reveal>
+          <span class="step__n">04</span>
+          <h3 class="step__title">Se o problema chegar</h3>
+          <p>O acompanhamento dos processos já faz parte do plano. <strong>Você não começa do zero no pior momento.</strong></p>
+        </li>
+      </ol>
+
+      <p class="method" data-reveal>Tudo pelo <strong>Método SOL</strong> (<span>Simplificar</span> · <span>Organizar</span> · <span>Liderar</span>), do livro <cite>Arquitetura da Ordem</cite>.</p>
     </div>
 
-    <div class="plans">
+    <div class="how__visual">
+      <div class="report" data-report data-reveal="right" aria-label="Exemplo ilustrativo do resultado do Diagnóstico Inicial">
+        <div class="report__page report__page--back" aria-hidden="true"></div>
+        <div class="report__page report__page--mid" aria-hidden="true"></div>
+        <div class="report__page">
+          <div class="report__head">
+            <img src="assets/img/simbolo-ouro.webp" alt="" width="33" height="30" loading="lazy">
+            <div>
+              <p class="report__kicker">Diagnóstico Inicial</p>
+              <p class="report__title">Mapa de riscos</p>
+            </div>
+          </div>
+          <p class="report__meta">Empresa exemplo · 22 funcionários · 2 sócios</p>
+          <ul class="report__bars">
+            <li><span>Sócios</span><i style="--v:.86" data-level="alto"></i><em>Alto</em></li>
+            <li><span>Decisões</span><i style="--v:.78" data-level="alto"></i><em>Alto</em></li>
+            <li><span>Contratos</span><i style="--v:.7" data-level="alto"></i><em>Alto</em></li>
+            <li><span>Trabalhista</span><i style="--v:.48" data-level="medio"></i><em>Médio</em></li>
+            <li><span>Cobrança</span><i style="--v:.36" data-level="medio"></i><em>Médio</em></li>
+          </ul>
+          <p class="report__sub">Por onde começar</p>
+          <ol class="report__order">
+            <li>Acordo entre sócios e quem decide o quê</li>
+            <li>Contratos próprios da empresa</li>
+            <li>Revisão trabalhista</li>
+          </ol>
+          <p class="report__note">Exemplo ilustrativo</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
-      <article class="plan" data-reveal style="--d:0ms">
-        <h3 class="plan__name">Proteção essencial</h3>
-        <p class="plan__claim">Segurança para organizar as bases.</p>
-        <p class="plan__for">
-          Para pequenas empresas e negócios que precisam reduzir riscos e contar com orientação
-          jurídica nas decisões do dia a dia.
-        </p>
-        <p class="plan__inc-title">Inclui</p>
-        <ul class="plan__inc">
+<!-- ═════════════ 5 · PLANOS ═════════════ -->
+<section class="section pine plans-sec" id="planos" aria-labelledby="planos-title">
+  <div class="shell">
+    <header class="sec-head" data-reveal>
+      <p class="eyebrow">Planos</p>
+      <h2 class="h2" id="planos-title">Planos com mensalidade fixa.</h2>
+      <p class="lede">Todos incluem acompanhamento de processos, para você não começar do zero se o problema chegar. E você não precisa decidir agora: o Diagnóstico Inicial indica o plano certo.</p>
+    </header>
+
+    <div class="plans">
+      <article class="plan" data-reveal style="--d:0">
+        <p class="plan__kicker">Para organizar as bases</p>
+        <h3 class="plan__name">Proteção Essencial</h3>
+        <p class="plan__for">Para quem está organizando as bases do negócio e quer reduzir riscos desnecessários.</p>
+        <ul class="plan__list">
           <li>Reunião estratégica trimestral</li>
-          <li>Revisão de até 3 contratos comerciais por mês</li>
-          <li>Suporte jurídico pelo WhatsApp</li>
+          <li>Revisão de até 3 contratos por mês</li>
+          <li>Dúvidas jurídicas pelo WhatsApp</li>
           <li>Diagnóstico inicial de riscos</li>
         </ul>
-        <div class="plan__block">
-          <p class="plan__inc-title">Contencioso</p>
-          <ul class="plan__inc">
-            <li>Análise inicial de qualquer novo processo, com parecer sobre riscos e possíveis caminhos.</li>
-          </ul>
+        <div class="plan__legal">
+          <p class="plan__legal-label"><svg class="ico" aria-hidden="true"><use href="#i-scale"/></svg>Processos</p>
+          <p>Análise de qualquer processo recebido e acompanhamento de até 5. A atuação na Justiça é contratada à parte, com condições de assinante.</p>
         </div>
-        <div class="plan__cta"><a class="btn btn--outline" href="https://wa.me/5511925483835?text=Ol%C3%A1.+Venho+pelo+site+e+gostaria+de+mais+informa%C3%A7%C3%B5es+sobre+como+o+plano+Prote%C3%A7%C3%A3o+Essencial+pode+ajudar+minha+empresa.&ref=plano-essencial" target="_blank" rel="noopener noreferrer">Conhecer o plano</a></div>
+        <a class="btn btn--outline-light" href="https://wa.me/5511925483835" data-wa="Olá! Vim pelo site e quero conhecer o plano Proteção Essencial." data-track="cta_plano" data-label="essencial" data-ref="plano-essencial" target="_blank" rel="noopener"><span>Quero conhecer</span></a>
       </article>
 
-      <article class="plan plan--featured" data-reveal style="--d:120ms">
-        <span class="plan__badge">Mais escolhido</span>
-        <h3 class="plan__name">Estruturação estratégica</h3>
-        <p class="plan__claim">Proteção contínua para empresas em crescimento.</p>
-        <p class="plan__for">
-          Para operações que ganharam complexidade e precisam organizar contratos, relações
-          trabalhistas e decisões entre os sócios.
-        </p>
-        <p class="plan__inc-title">Inclui</p>
-        <ul class="plan__inc">
-          <li>Reunião estratégica mensal com os sócios</li>
-          <li>Análise ilimitada de contratos simples</li>
-          <li>Elaboração de 1 contrato complexo por mês</li>
+      <article class="plan plan--featured" data-reveal style="--d:1">
+        <p class="plan__badge">Mais escolhido</p>
+        <p class="plan__kicker">Para empresas em crescimento</p>
+        <h3 class="plan__name">Estruturação Estratégica</h3>
+        <p class="plan__for">Para empresas que já sentem o peso dos contratos, da equipe e das decisões entre sócios.</p>
+        <ul class="plan__list">
+          <li>Reunião mensal com os sócios</li>
+          <li>Análise ilimitada de contratos simples + 1 contrato complexo por mês</li>
           <li>Auditoria trabalhista e preventiva anual</li>
           <li>Modelos de políticas internas e regulamentos</li>
         </ul>
-        <div class="plan__block">
-          <p class="plan__inc-title">Contencioso</p>
-          <ul class="plan__inc">
-            <li>Análise inicial de novos processos e gestão dos processos ativos incluída no acompanhamento.</li>
-          </ul>
+        <div class="plan__legal">
+          <p class="plan__legal-label"><svg class="ico" aria-hidden="true"><use href="#i-scale"/></svg>Processos</p>
+          <p>Análise de novos processos e <strong>gestão de até 10 processos ativos incluídas</strong> no plano.</p>
         </div>
-        <div class="plan__cta"><a class="btn" href="https://wa.me/5511925483835?text=Ol%C3%A1.+Venho+pelo+site+e+gostaria+de+mais+informa%C3%A7%C3%B5es+sobre+como+o+plano+Estrutura%C3%A7%C3%A3o+Estrat%C3%A9gica+pode+ajudar+minha+empresa.&ref=plano-estrategica" target="_blank" rel="noopener noreferrer">Conhecer o plano</a></div>
+        <a class="btn btn--gold" href="https://wa.me/5511925483835" data-wa="Olá! Vim pelo site e quero conhecer o plano Estruturação Estratégica." data-track="cta_plano" data-label="estrategica" data-ref="plano-estrategica" target="_blank" rel="noopener"><span>Quero conhecer</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </article>
 
-      <article class="plan" data-reveal style="--d:240ms">
-        <h3 class="plan__name">Parceria completa</h3>
-        <p class="plan__claim">Um jurídico sênior próximo das decisões mais importantes.</p>
-        <p class="plan__for">
-          Para grupos familiares, operações complexas e empresas em preparação para sucessão,
-          investimento ou venda.
-        </p>
-        <p class="plan__inc-title">Inclui</p>
-        <ul class="plan__inc">
-          <li>Advogado dedicado com atendimento prioritário</li>
-          <li>Duas reuniões estratégicas mensais</li>
+      <article class="plan" data-reveal style="--d:2">
+        <p class="plan__kicker">Para sucessão, investimento ou venda</p>
+        <h3 class="plan__name">Parceria Completa</h3>
+        <p class="plan__for">Para grupos familiares e empresas que se preparam para sucessão, investimento ou venda.</p>
+        <ul class="plan__list">
+          <li>2 reuniões mensais + revisão estratégica anual</li>
           <li>Contratos ilimitados</li>
           <li>Auditoria de compliance semestral</li>
           <li>Proteção preventiva do patrimônio dos sócios</li>
-          <li>Acompanhamento de negociações críticas</li>
-          <li>Preparação para due diligence e venda</li>
-          <li>Revisão estratégica anual</li>
+          <li>Advogado dedicado, com atendimento prioritário</li>
         </ul>
-        <div class="plan__block">
-          <p class="plan__inc-title">Contencioso</p>
-          <ul class="plan__inc">
-            <li>Gestão estratégica do contencioso do grupo e atuação em demandas trabalhistas de baixa complexidade, conforme os critérios do plano.</li>
-          </ul>
+        <div class="plan__legal">
+          <p class="plan__legal-label"><svg class="ico" aria-hidden="true"><use href="#i-scale"/></svg>Processos</p>
+          <p><strong>Gestão de todos os processos do grupo, até 25 ativos</strong>, com defesa em ações trabalhistas mais simples incluída.</p>
         </div>
-        <div class="plan__cta"><a class="btn btn--outline" href="https://wa.me/5511925483835?text=Ol%C3%A1.+Venho+pelo+site+e+gostaria+de+mais+informa%C3%A7%C3%B5es+sobre+como+o+plano+Parceria+Completa+pode+ajudar+minha+empresa.&ref=plano-completa" target="_blank" rel="noopener noreferrer">Conhecer o plano</a></div>
+        <a class="btn btn--outline-light" href="https://wa.me/5511925483835" data-wa="Olá! Vim pelo site e quero conhecer o plano Parceria Completa." data-track="cta_plano" data-label="completa" data-ref="plano-completa" target="_blank" rel="noopener"><span>Quero conhecer</span></a>
       </article>
-
     </div>
 
-    <div class="plans__note" data-reveal="fade">
-      <h4>* Sobre o contencioso</h4>
-      <p>
-        Os planos incluem acompanhamento, análise e gestão dos processos conforme o nível
-        contratado. A atuação judicial específica é avaliada de acordo com a natureza e a
-        complexidade de cada demanda — quando contratada separadamente, o assinante conta com
-        condições diferenciadas, prioridade de atendimento e honorários reduzidos.
-      </p>
-    </div>
+    <p class="plans__note" data-reveal>Não sabe qual plano combina com a sua empresa? <a href="#raio-x">Faça o Raio-X →</a></p>
   </div>
 </section>
 
-<!-- ═══════════════ 08 · LIVROS — um de cada vez, vídeo por rolagem ════════ -->
-<section class="bookstage" id="livros" data-stage style="height: 200vh">
-  <div class="bookstage__pin">
-    <div class="shell shell--wide">
-      <div class="bookstage__grid">
-
-        <div class="bookstage__media" id="livro-arquitetura">
-          <img loading="lazy" src="assets/img/capa-arquitetura.webp" alt="Capa do livro Arquitetura da Ordem" decoding="async">
-          <video data-scrub muted playsinline preload="none"
-                 data-src="assets/video/livro-arquitetura.mp4" data-src-sm="assets/video/livro-arquitetura-sm.mp4" aria-hidden="true"></video>
-        </div>
-
-        <div data-reveal="right">
-          <p class="eyebrow">Conheça nossos livros</p>
-          <h2 class="book__name">Arquitetura da Ordem</h2>
-          <p class="book__claim">
-            Estrutura, liderança e maturidade para empresas crescerem além do fundador.
-          </p>
-          <p class="book__text">
-            Mais de 30 anos de reestruturações empresariais complexas foram condensados em um
-            método aplicável à realidade de empresas em crescimento.
-          </p>
-          <p class="book__text">
-            Arquitetura da Ordem não é uma obra baseada apenas em conceitos acadêmicos. O livro
-            nasce da prática, de decisões difíceis, conflitos societários, processos de expansão e
-            desafios vividos ao lado de fundadores, sócios e lideranças. Contando a história real
-            da trajetória de seu fundador e seu método de Simplificar, Organizar e Liderar.
-          </p>
-          <div class="book__cta btn-row">
-            <a class="btn" href="https://sun.eduzz.com/797ZDYEV0E" target="_blank" rel="noopener noreferrer">Comprar o livro físico</a>
-            <a class="btn btn--outline" href="https://a.co/d/08emgbbC" target="_blank" rel="noopener noreferrer">Comprar e-book</a>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Faixa corrida entre as duas obras. O conteúdo aparece DUPLICADO de
-     propósito: é o que faz o laço da animação fechar sem emenda. -->
-<div class="marquee" aria-hidden="true">
-  <div class="marquee__track">
-    <span>Governança corporativa</span><i>·</i><span>Acordo de sócios</span><i>·</i><span>Advocacia preventiva</span><i>·</i><span>Sucessão familiar</span><i>·</i><span>Compliance trabalhista</span><i>·</i><span>Proteção tributária</span><i>·</i><span>Arquitetura da Ordem</span><i>·</i><span>Pensamento sistêmico</span><i>·</i>
-    <span>Governança corporativa</span><i>·</i><span>Acordo de sócios</span><i>·</i><span>Advocacia preventiva</span><i>·</i><span>Sucessão familiar</span><i>·</i><span>Compliance trabalhista</span><i>·</i><span>Proteção tributária</span><i>·</i><span>Arquitetura da Ordem</span><i>·</i><span>Pensamento sistêmico</span><i>·</i>
-  </div>
-</div>
-
-<section class="bookstage" data-stage style="height: 200vh">
-  <div class="bookstage__pin">
-    <div class="shell shell--wide">
-      <div class="bookstage__grid">
-
-        <div class="bookstage__media" id="livro-pensamento">
-          <img loading="lazy" src="assets/img/capa-pensamento.webp" alt="Capa do livro Pensamento Sistêmico Volume II" decoding="async">
-          <video data-scrub muted playsinline preload="none"
-                 data-src="assets/video/livro-pensamento.mp4" data-src-sm="assets/video/livro-pensamento-sm.mp4" aria-hidden="true"></video>
-        </div>
-
-        <div data-reveal="right">
-          <p class="eyebrow">Conheça nossos livros</p>
-          <h2 class="book__name">Pensamento Sistêmico</h2>
-          <p class="book__claim">Cases da Constelação Familiar Sistêmica — Volume II</p>
-          <p class="book__text">
-            Uma obra dedicada à compreensão das relações, dos vínculos e das dinâmicas que
-            influenciam sistemas familiares, organizacionais e sociais.
-          </p>
-          <p class="book__text">
-            A partir de casos práticos e reflexões conduzidas por diferentes especialistas, o livro
-            apresenta como o Pensamento Sistêmico pode ampliar a percepção sobre conflitos,
-            repetições de comportamento, dificuldades de comunicação e padrões que nem sempre são
-            visíveis em uma análise convencional.
-          </p>
-          <div class="book__cta btn-row">
-            <a class="btn" href="https://editoraleader.com.br/pensamento-sistemico-cases-da-constelac-o-familiar-sistemica-volume-ii" target="_blank" rel="noopener noreferrer">Comprar livro físico</a>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ══════════════════════ 09 · ONDE NOS ENCONTRAR ═════════════════════════ -->
-<section class="section section--deep stack" id="contato">
-  <div class="shell shell--wide">
-    <p class="eyebrow" data-reveal="fade">Onde nos encontrar</p>
-
-    <div class="find__grid">
-      <div>
-        <!-- duas linhas: 26ch é a medida em que a frase quebra depois de
-             "decisões," e o resto cabe inteiro na segunda -->
-        <h2 class="h2" data-reveal style="max-width:26ch; margin-bottom:1.75rem">
-          Perto das decisões, de onde a sua empresa estiver.
-        </h2>
-
-        <div class="find__item" data-reveal style="--d:80ms">
-          <p class="find__label">Localização</p>
-          <p class="find__value">Av. Ipanema, 165 — Empresarial 18 do Forte, Barueri&nbsp;-&nbsp;SP — Sala 1114</p>
-        </div>
-
-        <div class="find__item" data-reveal style="--d:160ms">
-          <p class="find__label">Redes sociais</p>
-          <a class="find__value" href="https://instagram.com/grupo.quezada" target="_blank" rel="noopener noreferrer">
-            Instagram · @grupo.quezada
-          </a>
-        </div>
-
-        <div class="find__item" data-reveal style="--d:240ms">
-          <p class="find__label">Primeiro passo</p>
-          <div class="btn-row" style="margin-top:0.7rem">
-            <a class="btn" href="https://wa.me/5511925483835?text=Ol%C3%A1.+Venho+pelo+site+e+gostaria+de+marcar+reuni%C3%A3o+para+entender+mais+sobre+a+Quezada.&ref=contato" target="_blank" rel="noopener noreferrer">
-              Agendar reunião
-              <svg class="btn__arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                <path d="M1 8h13M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Cartão do mapa -->
-      <div class="map glass" data-reveal="scale">
-        <div class="map__frame">
-          <iframe
-            title="Mapa — Av. Ipanema, 165, Empresarial 18 do Forte, Barueri - SP, sala 1114"
-            src="https://www.google.com/maps?q=Av.+Ipanema,+165+-+Empresarial+18+do+Forte+-+Barueri,+SP&amp;z=16&amp;output=embed"
-            loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade"
-            allowfullscreen></iframe>
-        </div>
-        <div class="map__foot">
-          <span class="map__addr">Av. Ipanema, 165 — Empresarial 18 do Forte, Barueri&nbsp;-&nbsp;SP — Sala 1114</span>
-          <a class="map__note" href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Ipanema,+165+-+Empresarial+18+do+Forte+-+Barueri,+SP"
-             target="_blank" rel="noopener noreferrer">Abrir no Google Maps →</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ══════════════════════════════ 10 · FAQ ════════════════════════════════ -->
-<section class="section section--paper" id="faq">
-  <div class="shell shell--wide">
-   <div class="faq__grid">
-    <div class="faq__head">
-      <p class="eyebrow" data-reveal="fade">Perguntas frequentes</p>
-      <h2 class="h2" data-reveal>O que costuma vir antes da primeira conversa.</h2>
-    </div>
-
-    <div class="faq" id="faq-list">
-
-      <div class="faq__item">
-        <button class="faq__q" aria-expanded="false">
-          Minha empresa é pequena demais para governança?
-          <span class="faq__icon" aria-hidden="true"></span>
-        </button>
-        <div class="faq__a"><div>
-          <p>Se a empresa tem sócios, funcionários ou contratos, já existem decisões, responsabilidades e riscos que precisam de clareza.</p>
-          <p>Governança não significa criar uma estrutura de multinacional. A Quezada implementa apenas o necessário para o tamanho e o momento atual da empresa, sem burocracia excessiva.</p>
-        </div></div>
-      </div>
-
-      <div class="faq__item">
-        <button class="faq__q" aria-expanded="false">
-          Qual é a diferença entre a Quezada e o meu advogado atual?
-          <span class="faq__icon" aria-hidden="true"></span>
-        </button>
-        <div class="faq__a"><div>
-          <p>Grande parte da advocacia atua de forma reativa: o profissional é procurado quando o conflito, a cobrança ou o processo já começou.</p>
-          <p>A Quezada também atua quando o problema existe, mas seu principal diferencial está na antecipação. Acompanhamos contratos, decisões, relações societárias e riscos para organizar a empresa antes que pequenas fragilidades se transformem em crises.</p>
-          <p>É a diferença entre apagar o incêndio e preparar a estrutura para reduzir a exposição a ele.</p>
-        </div></div>
-      </div>
-
-      <div class="faq__item">
-        <button class="faq__q" aria-expanded="false">
-          Posso começar com um projeto pontual antes de contratar um plano?
-          <span class="faq__icon" aria-hidden="true"></span>
-        </button>
-        <div class="faq__a"><div>
-          <p>Sim. O primeiro passo é o Diagnóstico Inicial, que identifica os principais riscos e prioridades da empresa.</p>
-          <p>A partir dele, pode ser recomendado um projeto específico, um plano de acompanhamento contínuo ou uma implementação em fases. Caso a empresa avance para um plano, o investimento do diagnóstico é abatido da primeira mensalidade.</p>
-        </div></div>
-      </div>
-
-      <div class="faq__item">
-        <button class="faq__q" aria-expanded="false">
-          Vocês atendem empresas fora de São Paulo?
-          <span class="faq__icon" aria-hidden="true"></span>
-        </button>
-        <div class="faq__a"><div>
-          <p>Sim. A Quezada atende empresas de todo o Brasil de forma 100% online.</p>
-          <p>Reuniões, diagnósticos, análises e acompanhamentos são conduzidos por processos estruturados, mantendo proximidade e continuidade independentemente da localização da empresa.</p>
-        </div></div>
-      </div>
-
-    </div>
-   </div>
-  </div>
-</section>
-
-<!-- ══════════════════════════════ CTA FINAL ═══════════════════════════════ -->
-<section class="section section--dark cta-final">
-  <span class="watermark" style="width:min(56vw,620px); aspect-ratio:1440/1230; left:50%; top:50%; transform:translate(-50%,-50%)" aria-hidden="true"></span>
+<!-- ═════════════ 6 · QUEM SOMOS ═════════════ -->
+<section class="section paper" id="quem" aria-labelledby="quem-title">
   <div class="shell">
-    <p class="eyebrow" data-reveal="fade">O primeiro passo</p>
-    <h2 class="display" data-reveal>Comece por onde <span class="gold">dói mais.</span></h2>
-    <p class="lede" data-reveal style="--d:120ms">
-      Uma conversa objetiva para entender o momento da empresa e mapear as prioridades:
-      o que é urgente e o que pode esperar.
-    </p>
-    <div class="btn-row" data-reveal style="--d:220ms">
-      <a class="btn" href="https://wa.me/5511925483835?text=Ol%C3%A1.+Venho+pelo+site+e+gostaria+de+marcar+reuni%C3%A3o+para+entender+mais+sobre+a+Quezada.&ref=faq" target="_blank" rel="noopener noreferrer">
-        Agendar reunião
-        <svg class="btn__arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-          <path d="M1 8h13M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-      </a>
-      <a class="btn btn--ghost" href="#planos">Ver os planos</a>
+    <header class="sec-head" data-reveal>
+      <p class="eyebrow">Quem somos</p>
+      <h2 class="h2" id="quem-title">Razão e emoção. <span class="h2__muted">Ele cuida da estrutura da empresa. Ela, das pessoas.</span></h2>
+    </header>
+
+    <figure class="duo" data-reveal="scale">
+      <picture>
+        <source media="(max-width: 700px)" srcset="assets/img/duo-sm.webp">
+        <img src="assets/img/duo.webp" alt="Angelson e Fabiana Quezada à mesa, com a escultura do Q dourado da Quezada entre os dois" width="1600" height="900" loading="lazy" data-parallax-inner>
+      </picture>
+    </figure>
+
+    <div class="people">
+      <article class="person" data-reveal="left">
+        <p class="person__role">Advogado e consultor de empresas</p>
+        <h3 class="person__name">Angelson Quezada</h3>
+        <blockquote class="person__quote">“O problema raramente está na falta de esforço. Está na ausência de estrutura.”</blockquote>
+        <p class="person__bio">Mais de 30 anos trabalhando com donos, sócios e conselhos. Foi <strong>diretor jurídico de um grupo de energia</strong> por 5 anos e hoje faz parte do <strong>conselho consultivo</strong> dele. Autor do livro <cite>Arquitetura da Ordem</cite>.</p>
+      </article>
+      <article class="person" data-reveal="right">
+        <p class="person__role">Advogada, especialista em Direito Sistêmico</p>
+        <h3 class="person__name">Fabiana Quezada</h3>
+        <blockquote class="person__quote">“Estrutura sem pessoas alinhadas é só burocracia. Pessoas alinhadas sem estrutura é só intenção.”</blockquote>
+        <p class="person__bio"><strong>Fundou a Sociedade Brasileira de Direito Sistêmico</strong> e presidiu a <strong>comissão do tema na OAB/SP</strong>. Cuida dos conflitos entre sócios, líderes e famílias.</p>
+      </article>
     </div>
+
+    <div class="proof-row">
+      <div class="video-card" data-reveal="left">
+        <button class="video-card__btn" type="button" data-video aria-label="Assistir ao vídeo com legenda: como a Quezada ajuda a sua empresa (47 segundos)">
+          <img src="assets/img/video-poster.webp" alt="" width="540" height="960" loading="lazy">
+          <span class="video-card__play" aria-hidden="true"><svg class="ico"><use href="#i-play"/></svg></span>
+          <span class="video-card__label">Assista · 47s</span>
+        </button>
+        <div class="video-card__text">
+          <p class="eyebrow">Em 47 segundos</p>
+          <p class="video-card__title">“Doutor, como vocês podem ajudar a minha empresa?”</p>
+          <p class="video-card__desc">O Angelson explica. Vídeo com legenda.</p>
+        </div>
+      </div>
+      <div class="books" data-reveal="right">
+        <p class="eyebrow">Método publicado · clique na capa para comprar</p>
+        <div class="books__covers">
+          <figure class="book"><a class="book__link" href="https://sun.eduzz.com/797ZDYEV0E" target="_blank" rel="noopener" data-track="livro_compra" data-label="arquitetura_da_ordem" aria-label="Comprar o livro físico Arquitetura da Ordem (abre em nova aba)"><img src="assets/img/livro-arquitetura.webp" alt="Capa do livro Arquitetura da Ordem, de Angelson Quezada" width="264" height="417" loading="lazy"><span class="book__buy">Comprar físico</span></a><figcaption><cite>Arquitetura da Ordem</cite><span>Angelson Quezada</span></figcaption></figure>
+          <figure class="book"><a class="book__link" href="https://editoraleader.com.br/pensamento-sistemico-cases-da-constelac-o-familiar-sistemica-volume-ii" target="_blank" rel="noopener" data-track="livro_compra" data-label="pensamento_sistemico" aria-label="Comprar o livro físico Pensamento Sistêmico, volume II (abre em nova aba)"><img src="assets/img/livro-pensamento.webp" alt="Capa do livro Pensamento Sistêmico, volume II" width="261" height="417" loading="lazy"><span class="book__buy">Comprar físico</span></a><figcaption><cite>Pensamento Sistêmico, vol. II</cite><span>com Fabiana Quezada</span></figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════ 7 · RAIO-X ═════════════ -->
+<section class="section night quiz-sec" id="raio-x" aria-labelledby="raio-title">
+  <img class="watermark" src="assets/img/selo-q.webp" alt="" width="983" height="900" loading="lazy" aria-hidden="true">
+  <div class="shell">
+    <header class="sec-head" data-reveal>
+      <p class="eyebrow">Raio-X Quezada</p>
+      <h2 class="h2" id="raio-title">Faça o Raio-X da sua empresa.</h2>
+      <p class="lede">8 perguntas, 2 minutos. Você vê na hora onde a empresa está mais exposta.</p>
+    </header>
+
+    <div class="quiz" data-quiz data-reveal="scale">
+      <div class="quiz__progress" aria-hidden="true"><span data-quiz-bar></span></div>
+      <p class="quiz__count" data-quiz-count aria-live="polite">Pergunta 1 de 8</p>
+
+      <div class="quiz__stage" data-quiz-stage>
+        <!-- perguntas geradas pelo JS a partir de QUIZ em js/main.js -->
+        <noscript><p class="quiz__noscript">Ative o JavaScript para fazer o Raio-X, ou <a href="https://wa.me/5511925483835">fale direto no WhatsApp</a>.</p></noscript>
+      </div>
+
+      <div class="quiz__nav">
+        <button class="quiz__back" type="button" data-quiz-back hidden><svg class="ico" aria-hidden="true"><use href="#i-back"/></svg>Voltar</button>
+      </div>
+    </div>
+    <p class="quiz__privacy" data-reveal>Suas respostas não ficam salvas no site. Elas só montam a mensagem que você decide enviar pelo WhatsApp.</p>
+  </div>
+</section>
+
+<!-- ═════════════ 8 · DÚVIDAS ═════════════ -->
+<section class="section ivory" id="faq" aria-labelledby="faq-title">
+  <div class="shell shell--narrow">
+    <header class="sec-head" data-reveal>
+      <h2 class="h2" id="faq-title">Dúvidas frequentes.</h2>
+    </header>
+    <div class="faq" data-faq>
+      <div class="faq__item" data-reveal>
+        <h3><button type="button" aria-expanded="false" aria-controls="faq-1" id="faq-1-b">Já tenho contador. Não é a mesma coisa?<span class="faq__icon" aria-hidden="true"></span></button></h3>
+        <div class="faq__panel" id="faq-1" role="region" aria-labelledby="faq-1-b"><div><p>Não. O contador cuida dos impostos e das contas. A Quezada cuida dos contratos, dos sócios, da equipe e dos processos. Um não substitui o outro, e trabalhamos junto com o seu contador.</p></div></div>
+      </div>
+      <div class="faq__item" data-reveal>
+        <h3><button type="button" aria-expanded="false" aria-controls="faq-2" id="faq-2-b">Já tenho advogado.<span class="faq__icon" aria-hidden="true"></span></button></h3>
+        <div class="faq__panel" id="faq-2" role="region" aria-labelledby="faq-2-b"><div><p>Ótimo. A Quezada trabalha junto com ele e entra antes do problema, organizando a empresa para o processo não chegar. E, se chegar, a equipe já conhece a sua empresa.</p></div></div>
+      </div>
+      <div class="faq__item" data-reveal>
+        <h3><button type="button" aria-expanded="false" aria-controls="faq-8" id="faq-8-b">Meu sócio quer sair (ou já estamos brigando). Vocês resolvem?<span class="faq__icon" aria-hidden="true"></span></button></h3>
+        <div class="faq__panel" id="faq-8" role="region" aria-labelledby="faq-8-b"><div><p>Sim. É o caso em que regra escrita e mediação fazem mais diferença: desenhar a saída ou um novo acordo sem destruir a empresa nem a relação, que muitas vezes é de família ou de anos. Quanto antes a conversa começa, mais caminhos existem.</p></div></div>
+      </div>
+      <div class="faq__item" data-reveal>
+        <h3><button type="button" aria-expanded="false" aria-controls="faq-10" id="faq-10-b">Já recebi um processo ou notificação. Vocês atendem?<span class="faq__icon" aria-hidden="true"></span></button></h3>
+        <div class="faq__panel" id="faq-10" role="region" aria-labelledby="faq-10-b"><div><p>Sim. O primeiro passo é entender o prazo e o risco do caso. Você conhece o valor de cada etapa antes de a defesa começar, sem cobrança sobre o resultado.</p></div></div>
+      </div>
+      <div class="faq__item" data-reveal>
+        <h3><button type="button" aria-expanded="false" aria-controls="faq-4" id="faq-4-b">Quanto custa?<span class="faq__icon" aria-hidden="true"></span></button></h3>
+        <div class="faq__panel" id="faq-4" role="region" aria-labelledby="faq-4-b"><div><p>Depende do tamanho e do momento da empresa. O valor é definido no Diagnóstico Inicial, junto com o plano indicado, para você comparar o investimento com o que será feito.</p></div></div>
+      </div>
+      <div class="faq__item" data-reveal>
+        <h3><button type="button" aria-expanded="false" aria-controls="faq-3" id="faq-3-b">Minha empresa é pequena. Faz sentido?<span class="faq__icon" aria-hidden="true"></span></button></h3>
+        <div class="faq__panel" id="faq-3" role="region" aria-labelledby="faq-3-b"><div><p>Se você tem equipe, sócio ou contratos que se repetem, faz. Se a empresa é só você, um plano mensal provavelmente ainda não compensa, e nós falamos isso na conversa.</p></div></div>
+      </div>
+      <div class="faq__item" data-reveal>
+        <h3><button type="button" aria-expanded="false" aria-controls="faq-5" id="faq-5-b">Vai burocratizar a minha empresa?<span class="faq__icon" aria-hidden="true"></span></button></h3>
+        <div class="faq__panel" id="faq-5" role="region" aria-labelledby="faq-5-b"><div><p>Não. Fazemos só o essencial para o tamanho atual da empresa. A ideia é tirar decisões das suas costas, não criar papelada.</p></div></div>
+      </div>
+      <div class="faq__item" data-reveal>
+        <h3><button type="button" aria-expanded="false" aria-controls="faq-6" id="faq-6-b">Vocês atendem fora de São Paulo?<span class="faq__icon" aria-hidden="true"></span></button></h3>
+        <div class="faq__panel" id="faq-6" role="region" aria-labelledby="faq-6-b"><div><p>Sim. O atendimento é 100% online, para todo o Brasil. O escritório fica em Barueri/SP.</p></div></div>
+      </div>
+      <div class="faq__item" data-reveal>
+        <h3><button type="button" aria-expanded="false" aria-controls="faq-9" id="faq-9-b">Como é a primeira conversa?<span class="faq__icon" aria-hidden="true"></span></button></h3>
+        <div class="faq__panel" id="faq-9" role="region" aria-labelledby="faq-9-b"><div><p>É uma reunião por vídeo com nosso especialista, de segunda a sábado, das 9h às 19h30. Você marca pelo WhatsApp e não precisa preparar nada. Tudo o que você contar fica sob sigilo profissional.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════ 9 · PRÓXIMO PASSO ═════════════ -->
+<section class="final" id="contato" aria-labelledby="final-title">
+  <img class="watermark watermark--final" src="assets/img/selo-q.webp" alt="" width="983" height="900" loading="lazy" aria-hidden="true">
+  <div class="shell final__inner" data-reveal>
+    <h2 class="display final__title" id="final-title">Vamos conversar sobre a sua empresa?</h2>
+    <p class="final__sub">Marque sua reunião por vídeo com nosso especialista. Sem compromisso.</p>
+    <a class="btn btn--gold btn--lg" href="https://wa.me/5511925483835" data-wa="Olá! Vim pelo site e quero marcar uma reunião sobre a minha empresa." data-track="cta_final" data-ref="contato" target="_blank" rel="noopener"><span>Marcar minha reunião</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    <p class="micro">Pelo WhatsApp</p>
   </div>
 </section>
 
 </main>
 
-<!-- ══════════════════════════════ RODAPÉ ══════════════════════════════════ -->
+<!-- ═════════════ RODAPÉ ═════════════ -->
 <footer class="footer">
-  <div class="shell shell--wide">
-    <div class="footer__grid">
-
-      <div class="footer__brand">
-        <a class="footer__mark" href="https://www.quezada.com.br/" aria-label="Quezada — Consultoria Estratégica e Governança Empresarial"></a>
-        <p>
-          Consultoria estratégica e governança empresarial para PMEs que querem crescer com
-          estrutura, proteção e pessoas alinhadas.
-        </p>
-        <small>A Quezada atua em total conformidade com as diretrizes da OAB.</small>
-      </div>
-
-      <div class="footer__col">
-        <h5>Navegação</h5>
-        <ul>
-          <li><a href="#conscientizacao">O problema</a></li>
-          <li><a href="#frentes">Onde entramos</a></li>
-          <li><a href="#planos">Planos</a></li>
-          <li><a href="#quem-conduz">Quem conduz</a></li>
-          <li><a href="#livros">Livros</a></li>
-          <li><a href="#faq">Perguntas frequentes</a></li>
-        </ul>
-      </div>
-
-      <div class="footer__col">
-        <h5>Contato</h5>
-        <ul>
-          <li><a href="https://wa.me/5511925483835?text=Ol%C3%A1.+Venho+pelo+site+e+gostaria+de+mais+informa%C3%A7%C3%B5es&ref=rodape" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
-          <li><a href="https://www.linkedin.com/in/angelsonquezada/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-          <li><a href="https://instagram.com/grupo.quezada" target="_blank" rel="noopener noreferrer">Instagram</a></li>
-          <li><a href="mailto:quezadaconsultoria@gmail.com">E-mail</a></li>
-          <li><a href="#contato">Av. Ipanema, 165 — Barueri, SP</a></li>
-        </ul>
-      </div>
-
-      <div class="footer__col">
-        <h5>Os livros</h5>
-        <ul>
-          <li><a href="#livro-arquitetura">Arquitetura da Ordem</a></li>
-          <li><a href="#livro-pensamento">Pensamento Sistêmico</a></li>
-          <li><a href="https://a.co/d/08emgbbC" target="_blank" rel="noopener noreferrer">Comprar na Amazon</a></li>
-        </ul>
-      </div>
-
+  <div class="shell footer__grid">
+    <div class="footer__brand">
+      <img src="assets/img/lockup-branco.webp" alt="Quezada, Consultoria Estratégica &amp; Governança Empresarial" width="180" height="175" loading="lazy">
     </div>
-
-    <div class="footer__bottom">
-      <span>© <span id="ano">2026</span> Quezada Consultoria &amp; Governança Empresarial</span>
-      <span class="footer__social">
-        <a href="/privacidade">Privacidade</a>
-        <a href="https://www.linkedin.com/in/angelsonquezada/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a href="https://instagram.com/grupo.quezada" target="_blank" rel="noopener noreferrer">Instagram</a>
-      </span>
+    <div>
+      <p class="footer__label">Contato</p>
+      <ul class="footer__list">
+        <li><a href="https://wa.me/5511925483835" data-wa="Olá! Vim pelo site da Quezada." data-track="cta_footer" data-ref="rodape" target="_blank" rel="noopener">WhatsApp · (11) 92548-3835</a></li>
+        <li><a href="mailto:contato@quezadaconsultoria.com.br">contato@quezadaconsultoria.com.br</a></li>
+        <li><a href="https://instagram.com/grupo.quezada" target="_blank" rel="noopener">Instagram · @grupo.quezada</a></li>
+      </ul>
     </div>
+    <div>
+      <p class="footer__label">Endereço</p>
+      <address class="footer__addr">Av. Ipanema, 165, Empresarial 18 do Forte<br>Sala 1114 · Barueri/SP<br>Atendimento 100% online para todo o Brasil</address>
+      <div class="footer__map">
+        <iframe src="https://www.google.com/maps?q=Av.+Ipanema,+165,+Empresarial+18+do+Forte,+Barueri+-+SP&amp;hl=pt-BR&amp;z=16&amp;output=embed" title="Mapa: Av. Ipanema, 165, Barueri/SP" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+      <a class="footer__maplink" href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Ipanema,+165,+Empresarial+18+do+Forte,+Barueri+-+SP" target="_blank" rel="noopener">Abrir no Google Maps →</a>
+    </div>
+  </div>
+  <div class="shell footer__base">
+    <p>© <span data-year>2026</span> Quezada. Todos os direitos reservados.</p>
+    <p><a href="privacidade.html">Política de Privacidade</a></p>
   </div>
 </footer>
 
+<!-- Barra fixa no celular -->
+<nav class="dock" data-dock aria-label="Ações rápidas">
+  <a class="dock__btn dock__btn--ghost" href="#raio-x" data-track="dock_quiz">Fazer o Raio-X</a>
+  <a class="dock__btn" href="https://wa.me/5511925483835" data-wa="Olá! Vim pelo site e quero conversar sobre a minha empresa." data-track="dock_whatsapp" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg>WhatsApp</a>
+</nav>
 
+<!-- Popup do Raio-X (aparece após 10s, 1x por sessão) -->
+<div class="qpop" data-qpop hidden>
+  <div class="qpop__backdrop" data-qpop-close></div>
+  <div class="qpop__card" role="dialog" aria-modal="true" aria-labelledby="qpop-title" aria-describedby="qpop-text">
+    <button class="exit__x" type="button" data-qpop-close aria-label="Fechar"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></button>
+    <figure class="qpop__media">
+      <picture>
+        <source media="(max-width: 700px)" srcset="assets/img/popup-angelson-sm.webp">
+        <img src="assets/img/popup-angelson.webp" alt="Angelson Quezada sentado sob um foco de luz, pensativo" width="640" height="800" loading="lazy">
+      </picture>
+    </figure>
+    <div class="qpop__body">
+      <p class="eyebrow">Raio-X Quezada · 2 minutos</p>
+      <p class="qpop__title" id="qpop-title">
+        <span class="qpop__lead">Cansado de</span>
+        <!-- frases digitadas e apagadas em sequência; edite a lista em data-phrases (separadas por |) -->
+        <span class="qpop__rot" aria-hidden="true" data-phrases="tudo depender de você?|apagar incêndio todo dia?|medo de processo trabalhista?|trabalhar nas férias?|contrato que não protege?|sócio sem nada no papel?|cliente que não paga?">
+          <span class="qpop__sizer"></span>
+          <span class="qpop__type"><span data-type-text>tudo depender de você?</span><span class="qpop__caret"></span></span>
+        </span>
+        <span class="sr-only">tudo depender de você, apagar incêndio todo dia, medo de processo trabalhista, trabalhar nas férias, contrato que não protege, sócio sem nada no papel ou cliente que não paga?</span>
+      </p>
+      <p class="qpop__text" id="qpop-text">Faça o Raio-X Quezada: 8 perguntas, 2 minutos, sem cadastro. <strong>Você vê na hora onde a sua empresa está mais exposta.</strong></p>
+      <div class="qpop__actions">
+        <button class="btn btn--gold btn--lg" type="button" data-qpop-go><span>Quero fazer o Raio-X</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        <p class="micro">8 perguntas · sem cadastro · resultado na hora</p>
+        <button class="exit__later" type="button" data-qpop-close>Agora não</button>
+      </div>
+    </div>
+  </div>
+</div>
 
-<!-- ══ Vercel Web Analytics ═════════════════════════════════════════════
-     Servido do proprio dominio (/_vercel/...), e nao de um terceiro: nenhum
-     bloqueador de anuncio o derruba, ao contrario do Pixel. Nao grava cookie,
-     entao nao depende de consentimento. ~1KB e `defer`: nao disputa nada com
-     a primeira pintura.
+<!-- Vídeo (modal) -->
+<div class="vmodal" data-vmodal hidden>
+  <div class="vmodal__backdrop" data-vmodal-close></div>
+  <div class="vmodal__box" role="dialog" aria-modal="true" aria-label="Vídeo: como a Quezada ajuda">
+    <button class="exit__x" type="button" data-vmodal-close aria-label="Fechar vídeo"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></button>
+    <video data-vmodal-video controls playsinline preload="none" poster="assets/img/video-poster.webp" width="720" height="1280">
+      <source src="assets/video/como-ajudamos.mp4" type="video/mp4">
+    </video>
+    <a class="btn btn--gold vmodal__cta" href="https://wa.me/5511925483835" data-wa="Olá! Vi o vídeo do Angelson no site e quero dar o próximo passo." data-track="cta_video" target="_blank" rel="noopener"><span>Quero dar o próximo passo</span></a>
+  </div>
+</div>
 
-     Mede so visita e origem do trafego. O percurso por secao NAO passa por
-     aqui: evento customizado e recurso do plano Pro, entao o initMedicao()
-     manda direto para /api/evento.
+<!-- Aviso de cookies: informativo (o Pixel carrega pelo GTM). Some depois de "Entendi". -->
+<div class="consent" data-consent hidden>
+  <p>Usamos cookies para medir o resultado dos nossos anúncios. <a href="privacidade.html">Saiba mais</a>.</p>
+  <div><button type="button" class="consent__btn consent__btn--ok" data-consent-ok>Entendi</button></div>
+</div>
 
-     Ativar no painel nao basta: a Vercel so serve este arquivo em deploys
-     criados DEPOIS da ativacao. Se responder 404, e isso — refaca o deploy.
-     ═══════════════════════════════════════════════════════════════════════ -->
-<script>
-  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
-</script>
-<script defer src="/_vercel/insights/script.js"></script>
+<!-- Ícones -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M12 3.5c-4.7 0-8.5 3.4-8.5 7.6 0 2.2 1 4.1 2.7 5.5L5.5 20.5l4.1-2c.8.2 1.6.3 2.4.3 4.7 0 8.5-3.4 8.5-7.6S16.7 3.5 12 3.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></symbol>
+  <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 4v16M8 20h8M4.5 7.5h15M12 4.5l-1.2 3h2.4M6.5 7.5 3.5 13a3 3 0 0 0 6 0l-3-5.5zM17.5 7.5l-3 5.5a3 3 0 0 0 6 0l-3-5.5z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-drag" viewBox="0 0 24 24"><path d="M9 7l-5 5 5 5M15 7l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<script src="js/main.js" defer></script>
 </body>
 </html>

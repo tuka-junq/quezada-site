@@ -5,19 +5,22 @@
  * event_id. A Meta recebe os dois caminhos e descarta a duplicata, entao o
  * lead so conta uma vez. Se um adblocker matar o pixel, este caminho entrega.
  *
- * Variaveis de ambiente (Vercel > Settings > Environment Variables):
- *   META_PIXEL_ID    1413176104254902
- *   META_CAPI_TOKEN  token gerado no Events Manager (escopado no pixel)
+ * Versao do site quezada.com.br feito a partir da LP (dez/2026): mesmo codigo
+ * do endpoint da LP, com as origens do quezada.com.br.
+ *
+ * Variaveis de ambiente (Vercel > projeto quezada-site > Settings > Environment Variables),
+ * ja configuradas la desde 31/08/2026:
+ *   META_PIXEL_ID    1413176104254902  (Pixel - Grupo Quezada)
+ *   META_CAPI_TOKEN  token do Events Manager para esse pixel
  */
 
 const API_VERSION = 'v23.0';
 
 // Evento que nao estiver aqui e recusado. O endpoint e publico: sem essa
 // trava qualquer um poderia injetar conversao falsa e sujar a otimizacao.
-// 'Percurso' nao tem par no navegador: e so server-side. O plano Hobby da Vercel
-// nao da eventos customizados (o painel manda fazer upgrade para Pro), entao o
-// tempo por secao vem parar aqui — e de quebra vira publico de remarketing.
-const EVENTOS_PERMITIDOS = new Set(['Lead', 'ViewContent', 'PageView', 'Interesse', 'Percurso']);
+// Lead_Q = enviou o diagnostico do Raio-X; Lead_F = qualquer outro WhatsApp.
+// Lead_Q/Lead_F: eventos da página nova. Lead/Interesse/Percurso: tags que já existem no GTM do site (GTM-NZGWVXPR).
+const EVENTOS_PERMITIDOS = new Set(['Lead_Q', 'Lead_F', 'Lead', 'ViewContent', 'PageView', 'Interesse', 'Percurso']);
 
 const ORIGENS_PERMITIDAS = [
   'https://www.quezada.com.br',
